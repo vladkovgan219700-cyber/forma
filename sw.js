@@ -1,4 +1,4 @@
-const C='forma-v2',F=['./','./index.html','./app.js?v=2','./data.js?v=2','./styles.css?v=2','./manifest.json','./icon-180.png','./icon-192.png','./icon-512.png'];
+const C='forma-v5',F=['./','./index.html','./app.js?v=5','./data.js?v=5','./styles.css?v=5','./lang-keys.js?v=5','./lang-en.js?v=5','./lang-pl.js?v=5','./lang-uk.js?v=5','./lang-es.js?v=5','./lang-tr.js?v=5','./manifest.json','./icon-180.png','./icon-192.png','./icon-512.png'];
 self.addEventListener('install',e=>{e.waitUntil(caches.open(C).then(c=>c.addAll(F)).catch(()=>{}));self.skipWaiting()});
 self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x!==C).map(x=>caches.delete(x)))));self.clients.claim()});
 self.addEventListener('fetch',e=>{if(e.request.method!=='GET')return;e.respondWith(fetch(e.request).then(r=>{const cp=r.clone();caches.open(C).then(c=>c.put(e.request,cp));return r}).catch(()=>caches.match(e.request,{ignoreSearch:false}).then(r=>r||caches.match('./index.html'))))});

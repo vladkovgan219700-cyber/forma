@@ -14,14 +14,15 @@
 <link rel="icon" href="icon-192.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700&family=Onest:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=2">
+<link rel="stylesheet" href="styles.css?v=5">
 </head>
 <body>
 <div id="app">
-  <main id="scr"><p style="padding:40px 0;text-align:center;color:#888">Загружаю «Форму»…</p></main>
-  <nav id="tabs" aria-label="Разделы"></nav>
+  <main id="scr"></main>
+  <nav id="tabs"></nav>
 </div>
-<script src="data.js?v=2"></script>
-<script src="app.js?v=2"></script>
+<script>(function(){var L=['en','pl','uk','es','tr'],c='';try{var s=JSON.parse(localStorage.getItem('forma2')||'{}');c=(s.set&&s.set.lang)||(s.prof?'ru':'');}catch(e){}if(!c){var n=(navigator.language||'ru').slice(0,2).toLowerCase();c=(n==='ru'||n==='be'||n==='kk')?'ru':(L.indexOf(n)>=0?n:'en');}if(c!=='ru')document.write('<script src="lang-keys.js?v=5"><\/script><script src="lang-'+c+'.js?v=5"><\/script>');})();</script>
+<script src="data.js?v=5"></script>
+<script src="app.js?v=5"></script>
 </body>
 </html>
