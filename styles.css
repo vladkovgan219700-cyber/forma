@@ -60,3 +60,8 @@ textarea{padding:10px 12px}
 @media (max-width:360px){#tabs button{font-size:10px}.seg button{font-size:13px}h1{font-size:22px}.big{font-size:23px}#scr{padding-left:12px;padding-right:12px}}
 input[type=checkbox]{flex:none;accent-color:var(--acc)}
 @media (max-width:340px){.seg button{font-size:12px;letter-spacing:-.2px}}
+.card.onbg{background:var(--soft);border-color:transparent}
+.dark .bar{background:color-mix(in srgb,currentColor 18%,transparent)}
+:root{--card:light-dark(#FBF8F2,#1c1d21)}
+.card.dark{background:light-dark(var(--ink),#D9D3C8);color:light-dark(var(--bg),#1F2023)}
+:root{--bg:light-dark(#ECE8E0,#111214);--card:light-dark(#F4F0E7,#1c1d21);--soft:light-dark(#E4DFD5,#24252a);--line:light-dark(#DAD4C9,#2b2c32);--sil:light-dark(#E2DDD3,#26272c)}
